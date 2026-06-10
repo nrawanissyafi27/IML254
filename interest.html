@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="keywords" content="personal website, student, profile">
+<meta name="description" content="My Personal Website">
+<meta name="author" content="Your Name">
+
+<title>My Personal Website</title>
+
+<link rel="stylesheet" href="css/interest.css">
+
+</head>
+
+<body>
+
+<audio id="bgMusic" autoplay loop>
+    <source src="audio/XO.mp3" type="audio/mpeg">
+</audio>
+
+<!-- HEADER -->
+<header>
+
+<div class="logo">
+    <a href="index.html">
+        <img src="image/a3.png" alt="Website Logo">
+    </a>
+</div>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">It's Me</a>
+    <a href="education.html">Education</a>
+    <a href="family.html">My Beloved</a>
+    <a href="interest.html">Interest</a>
+    <a href="socials.html">Socialzz</a>
+    <a href="gallery.html">Gallery</a>
+</nav>
+
+</header> 
+
+<!-- MAIN CONTENT -->
+<div class="interest-section">
+
+     <h2 class="interest-title">*ੈ✩₊˚𝐖𝐞𝐥𝐜𝐨𝐦𝐞 𝐭𝐨 𝐌𝐲 𝐈𝐧𝐭𝐞𝐫𝐞𝐬𝐭 𝐖𝐨𝐫𝐥𝐝*ੈ✩₊˚</h2>
+
+    <div class="interest-cards">
+
+        <!-- Games -->
+        <div class="card" onclick="openGallery('games')">
+            <img src="image/game.jpeg" alt="Games">
+            <h3>🎮 Games</h3>
+            <p>My favorite games and gaming memories.</p>
+        </div>
+
+        <!-- Anime -->
+        <div class="card" onclick="openGallery('anime')">
+            <img src="image/anime.jpeg" alt="Anime">
+            <h3>🌸 Anime</h3>
+            <p>Anime characters and series I enjoy.</p>
+        </div>
+
+        <!-- K-Pop -->
+        <div class="card" onclick="openGallery('kpop')">
+            <img src="image/kpop.jpeg" alt="K-Pop">
+            <h3>🎵 K-Pop</h3>
+            <p>Groups and idols I listen everyday.</p>
+        </div>
+
+        <!-- Pop Mart -->
+        <div class="card" onclick="openGallery('popmart')">
+            <img src="image/popmart.jpeg" alt="Pop Mart">
+            <h3>🧸 Pop Mart</h3>
+            <p>My favorite Pop Mart collections.</p>
+        </div>
+
+        <!-- Marching Band -->
+        <div class="card" onclick="openGallery('band')">
+            <img src="image/band.jpeg" alt="Marching Band">
+            <h3>🥁 Marching Band</h3>
+            <p>Performances and memories.</p>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Note -->
+    <div class="note-wrapper">
+    <div class="gallery-note">
+        Click any card above to explore my interests and memories
+    </div>
+</div> 
+
+<div id="galleryContainer" class="gallery-container">
+
+    <h2 id="galleryTitle"></h2>
+
+    <div id="galleryImages" class="gallery-grid"></div>
+
+</div>
+
+<script>
+const galleries = {
+
+    games:{
+        title:"🎮 Games Gallery",
+        images:[
+         {
+            img:"image/game1.jpeg",
+            note:"Roblox"
+        },
+        {
+            img:"image/game2.jpeg",
+            note:"Heartopia"
+        },
+        {
+            img:"image/game3.jpeg",
+            note:"Mobile Legends."
+        },
+        {
+            img:"image/game4.jpeg",
+            note:"Minecraft"
+        }
+    ]
+    },
+
+    anime:{
+        title:"🌸 Anime Gallery",
+        images:[
+         {
+            img:"image/anime1.jpeg",
+            note:"Heli from Dark Moon"
+        },
+        {
+            img:"image/anime2.jpeg",
+            note:"Arataka Reigen from Mob Pschyo 100"
+        },
+        {
+            img:"image/anime3.jpeg",
+            note:"Haruka Sakura from Windbreaker"
+        },
+        {
+            img:"image/anime4.jpeg",
+            note:"Mashley from Mashley"
+        }
+    ]
+    },
+
+    kpop:{
+        title:"🎵 K-Pop Gallery",
+        images:[
+         {
+            img:"image/kpop1.jpeg",
+            note:"Enhypen"
+        },
+        {
+            img:"image/kpop2.jpeg",
+            note:"Plave"
+        },
+        {
+            img:"image/kpop3.jpeg",
+            note:"Cortis"
+        },
+        {
+            img:"image/kpop4.jpeg",
+            note:"WOODZ"
+        }
+    ]
+    },
+
+    popmart:{
+        title:"🧸 Pop Mart Gallery",
+        images:[
+         {
+            img:"image/popmart1.jpeg",
+            note:"Hirono (Roads to Journal)"
+        },
+        {
+            img:"image/popmart2.jpeg",
+            note:"Dimoo(The Secret Theatre Club)"
+        },
+        {
+            img:"image/popmart3.jpeg",
+            note:"Skullpanda (Melody)"
+        },
+        {
+            img:"image/popmart4.jpeg",
+            note:"Hirono (Roads to Journal and Fight for Joy)"
+        }
+    ]
+    },
+
+    band:{
+        title:"🥁 Marching Band Gallery",
+        images:[
+         {
+            img:"image/band1.jpeg",
+            note:"Club Festival 2025 performance"
+        },
+        {
+            img:"image/band2.jpeg",
+            note:"View of percussion at Stadium Sultan Abdul Halim"
+        },
+        {
+            img:"image/band3.jpeg",
+            note:"My cute bass drums"
+        },
+        {
+            img:"image/band4.jpeg",
+            note:"With Jember marching band from Indonesia"
+        }
+    ]
+    }
+    };
+
+function openGallery(category){
+
+    document.getElementById("galleryTitle").innerHTML =
+        galleries[category].title;
+
+    let gallery =
+        document.getElementById("galleryImages");
+
+    gallery.innerHTML = "";
+
+    galleries[category].images.forEach(item => {
+
+    gallery.innerHTML += `
+        <div class="gallery-item">
+            <img src="${item.img}" class="gallery-photo">
+            <p class="photo-note">${item.note}</p>
+        </div>
+    `;
+
+});
+
+    // Fade animation
+    document.getElementById("galleryContainer")
+        .classList.remove("show-gallery");
+
+    void document.getElementById("galleryContainer")
+        .offsetWidth;
+
+    document.getElementById("galleryContainer")
+        .classList.add("show-gallery");
+
+    // Smooth scroll
+    setTimeout(() => {
+        document.getElementById("galleryContainer")
+            .scrollIntoView({
+                behavior:"smooth",
+                block:"start"
+            });
+    }, 300);
+
+}
+
+window.addEventListener("load", function () {
+    document.getElementById("bgMusic").play().catch(() => {});
+});
+
+document.addEventListener("click", function () {
+    document.getElementById("bgMusic").play();
+}, { once: true });
+</script>
+
+<!-- DISCLAIMER -->
+<footer>
+
+Copyright © 2026 Anis's Digital World  
+</footer>
+</body>
+</html>

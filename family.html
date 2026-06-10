@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="keywords" content="personal website, student, profile">
+<meta name="description" content="My Personal Website">
+<meta name="author" content="Your Name">
+
+<title>My Personal Website</title>
+
+<link rel="stylesheet" href="css/family.css">
+
+</head>
+
+<body>
+
+<audio id="bgMusic" autoplay loop>
+    <source src="audio/XO.mp3" type="audio/mpeg">
+</audio>
+
+<!-- HEADER -->
+<header>
+
+<div class="logo">
+    <a href="index.html">
+        <img src="image/a3.png" alt="Website Logo">
+    </a>
+</div>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">It's Me</a>
+    <a href="education.html">Education</a>
+    <a href="family.html">My Beloved</a>
+    <a href="interest.html">Interest</a>
+    <a href="socials.html">Socialzz</a>
+    <a href="gallery.html">Gallery</a>
+</nav>
+
+</header>
+
+<!-- MAIN CONTENT -->
+<div class="main-content">
+
+    <h2>𓂃˖˳·˖ ִֶָ ⋆𝐋𝐞𝐭 𝐦𝐞 𝐢𝐧𝐭𝐫𝐨𝐝𝐮𝐜𝐞 𝐦𝐲 𝐥𝐨𝐯𝐞𝐥𝐲 𝐟𝐚𝐦𝐢𝐥𝐲!͙ ⋆ ִֶָ˖·˳˖𓂃 ִֶָ</h2>
+
+<div class="marquee-container">
+
+    <div class="marquee-gallery">
+
+        <img src="image/family.jpeg" class="gallery-img">
+        <img src="image/family2.jpeg" class="gallery-img">
+        <img src="image/family3.jpeg" class="gallery-img">
+	<img src="image/family4.jpeg" class="gallery-img">
+
+	<!-- Duplicate images for smooth looping -->
+	<img src="image/family.jpeg" class="gallery-img">
+        <img src="image/family2.jpeg" class="gallery-img">
+        <img src="image/family3.jpeg" class="gallery-img">
+	<img src="image/family4.jpeg" class="gallery-img">
+
+
+
+    </div>
+
+</div>
+
+ <h3>"𝙵𝚊𝚖𝚒𝚕𝚢 𝚒𝚜 𝚗𝚘𝚝 𝚊𝚗 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚝𝚑𝚒𝚗𝚐. 𝙸𝚝’𝚜 𝚎𝚟𝚎𝚛𝚢𝚝𝚑𝚒𝚗𝚐." – 𝙼𝚒𝚌𝚑𝚊𝚎𝚕 𝙹. 𝙵𝚘𝚡</h3>
+
+<div class="family-gallery">
+
+    <div class="member">
+        <img src="image/father.jpeg">
+        <div class="content">
+            <h2>Father</h2>
+            <p>The pillar of our family. His name is Mohd Sobberi bin Ismail. The 58-year-old is a former army member who served for 25 years. His birthday is March 15, 1968 and he is the eldest child in his family.</p>
+        </div>
+    </div>
+
+    <div class="member">
+        <img src="image/mother.jpeg">
+        <div class="content">
+            <h2>Mother</h2>
+            <p>The heart of our family.Mohd Sobberi's wife named Azlina binti Ahmad is 55 years old. She is a former clerk for the area farmers' organization and became a housewife after several years of marriage. Her birthday is 2 July 1971.</p>
+        </div>
+    </div>
+
+    <div class="member">
+        <img src="image/brother1.jpeg">
+        <div class="content">
+            <h2>First Brother</h2>
+            <p>The eldest son in my family is named Muhammad Aidil Syahmie bin Mohd Sobberi, 25 years old. He works as a barista at a small stall. His birthday is 2 January 2001.</p>
+        </div>
+    </div>
+
+    <div class="member">
+        <img src="image/brother2.jpeg">
+        <div class="content">
+            <h2>Second Brother</h2>
+            <p>The second son in my family is named Muhammad Afif Syauqie bin Mohd Sobberi, 24 years old. Now working as an air force officer after working in a factory for 2 years. His birthday is December 14, 2002.</p>
+        </div>
+    </div>
+
+</div>
+
+<div id="popup">
+    <span id="closeBtn">&times;</span>
+    <img id="popupImg">
+</div>
+   
+</div>
+
+<script>
+const images = document.querySelectorAll(".gallery-img");
+
+const popup = document.getElementById("popup");
+
+const popupImg = document.getElementById("popupImg");
+
+const closeBtn = document.getElementById("closeBtn");
+
+images.forEach(img => {
+
+    img.addEventListener("click", () => {
+
+        popup.style.display = "block";
+
+        popupImg.src = img.src;
+
+    });
+
+});
+
+closeBtn.addEventListener("click", () => {
+
+    popup.style.display = "none";
+
+});
+
+popup.addEventListener("click", (e) => {
+
+    if(e.target === popup){
+
+        popup.style.display = "none";
+
+    }
+
+});
+
+window.addEventListener("load", function () {
+    document.getElementById("bgMusic").play().catch(() => {});
+});
+
+document.addEventListener("click", function () {
+    document.getElementById("bgMusic").play();
+}, { once: true });
+</script>
+
+<!-- DISCLAIMER -->
+<footer>
+
+Copyright © 2026 Anis's  Digital  World  
+</footer>
+</body>
+</html>

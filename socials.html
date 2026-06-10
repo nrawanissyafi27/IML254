@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="keywords" content="personal website, student, profile">
+<meta name="description" content="My Personal Website">
+<meta name="author" content="Your Name">
+
+<title>My Personal Website</title>
+
+<link rel="stylesheet" href="css/socials.css">
+
+</head>
+
+<body>
+
+<audio id="bgMusic" autoplay loop>
+    <source src="audio/XO.mp3" type="audio/mpeg">
+</audio>
+
+<!-- HEADER -->
+<header> 
+
+<div class="logo">
+    <a href="index.html">
+        <img src="image/a3.png" alt="Website Logo">
+    </a>
+</div>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">It's Me</a>
+    <a href="education.html">Education</a>
+    <a href="family.html">My Beloved</a>
+    <a href="interest.html">Interest</a>
+    <a href="socials.html">Socialzz</a>
+    <a href="gallery.html">Gallery</a>
+</nav>
+
+</header> 
+
+<!-- MAIN CONTENT -->
+<div id="socialPage">
+
+    <h2 class="social-title">*ੈ✩‧₊˚𝐀 𝐩𝐞𝐞𝐤 𝐦𝐲 𝐝𝐢𝐠𝐢𝐭𝐚𝐥 𝐥𝐢𝐟𝐞*ੈ✩‧₊˚</h2>
+
+    <div class="card-grid">
+
+        <!-- Instagram -->
+        <div class="flip-card"
+     onclick="showGallery(this,'instagram')">
+
+            <div class="flip-card-inner">
+
+                <div class="flip-card-front">
+		    <span class="card-number">01</span>
+                    <h3>Instagram</h3>
+                </div>
+
+                <div class="flip-card-back">
+                    <img src="image/ig.png" class="logo-img">
+                    <p>Click to view more!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- TikTok -->
+        <div class="flip-card"
+     onclick="showGallery(this,'tiktok')">
+
+            <div class="flip-card-inner">
+
+                <div class="flip-card-front">
+		    <span class="card-number">02</span>
+                    <h3>TikTok</h3>
+                </div>
+
+                <div class="flip-card-back">
+                    <img src="image/tiktok.png" class="logo-img">
+                    <p>Click to view more!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Youtube -->
+        <div class="flip-card"
+     onclick="showGallery(this,'youtube')">
+
+            <div class="flip-card-inner">
+
+                <div class="flip-card-front">
+		    <span class="card-number">03</span>
+                    <h3>Youtube</h3>
+                </div>
+
+                <div class="flip-card-back" class="logo-img">
+                    <img src="image/youtube.png" class="logo-img">
+                    <p>Click to view more!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Spotify -->
+        <div class="flip-card"
+     onclick="showGallery(this,'spotify')">
+
+            <div class="flip-card-inner">
+
+                <div class="flip-card-front">
+		    <span class="card-number">04</span>
+                    <h3>Spotify</h3>
+                </div>
+
+                <div class="flip-card-back">
+                    <img src="image/spotify.png" class="logo-img">
+                    <p>Click to view more!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Weverse -->
+        <div class="flip-card"
+     onclick="showGallery(this,'weverse')">
+
+            <div class="flip-card-inner">
+
+                <div class="flip-card-front">
+		    <span class="card-number">05</span>
+                    <h3>Weverse</h3>
+                </div>
+
+                <div class="flip-card-back">
+                    <img src="image/weverse.png" class="logo-img">
+                    <p>Click to view more!</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<div id="galleryContainer" class="gallery-container"></div>
+
+<div class="social-link">
+    <a id="visitLink" href="#" target="_blank">
+        ⋆.𐙚 ̊  Click this link⋆.𐙚 ̊
+    </a>
+</div>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox">
+    <span class="close-lightbox">&times;</span>
+    <img id="lightbox-img" src="">
+</div>
+
+<script>
+const galleries = {
+
+   instagram:[
+   {
+        img:"image/ig1.jpeg",
+	note:"My Instagram profile"
+        },
+        {
+        img:"image/ig2.jpeg",
+	note:"My posting for memories"
+        },
+        {
+        img:"image/ig3.jpeg",
+	note:"Highlight to keep me remembering every story I've made before"
+        },
+        {
+        img:"image/ig4.png",
+	note:"The people that I follow at Instagram"
+        }
+    ],
+
+    tiktok:[
+    {
+        img:"image/tiktok1.jpeg",
+	note:"Place that I always shopping online"
+        },
+        {	
+        img:"image/tiktok2.jpeg",
+	note:"My Tiktok profile"
+        },
+        {
+        img:"image/tiktok3.jpeg",
+	note:"Posting that I ever made before"
+        },
+        {
+        img:"image/tiktok4.png",
+	note:"The people that I follow at Tiktok"
+        }
+    ],
+
+    youtube:[
+    {
+        img:"image/youtube1.jpeg",
+	note:"My comfort videos that I always watching"
+        },
+        {
+        img:"image/youtube2.jpeg",
+	note:"The channel that I subscribe for many years"
+        },
+        {
+        img:"image/youtube3.jpeg",
+	note:"My channel that have one posting about life at UiTM Kedah"
+        },
+        {
+        img:"image/youtube4.png",
+	note:"Variety of videos like gaming, music and podcast"
+        }
+    ],
+
+    spotify:[
+    {
+        img:"image/spotify1.jpeg",
+	note:"My favourite singer and group"
+        },
+        {
+        img:"image/spotify2.jpeg",
+	note:"My favourite songs that I never bored"
+        },
+        {
+        img:"image/spotify3.jpeg",
+	note:"Playlist that have variety of songs"
+        },
+        {
+        img:"image/spotify4.jpeg",
+	note:"My spotify profile"
+        }
+    ],
+
+    weverse:[
+    {
+        img:"image/weverse1.jpeg",
+	note:"Feed based on community that I joined"
+        },
+        {
+        img:"image/weverse2.jpeg",
+	note:"Kpop shop named Weverse Shop"
+        },
+        {
+        img:"image/weverse3.jpeg",
+	note:"Community that I've joined for many years"
+        },
+        {
+        img:"image/weverse4.jpeg",
+	note:"Have party featured that fans create listen the songs"
+        }
+    ]
+
+};
+
+const links = {
+
+    instagram:"https://www.instagram.com/cloudy_27_?igsh=MXhsNjQ3ZDc5NHhpdw%3D%3D&utm_source=qr",
+
+    tiktok:"https://www.tiktok.com/@cloudy_27_",
+
+    youtube:"https://www.youtube.com/@waniss27",
+
+    spotify:"https://open.spotify.com/user/c8jhd0r46lhsu7jmq4s3utxag?si=WAN3HNBCRWS5rt2YpCpGSA",
+
+    weverse:"https://weverse.io/"
+};
+
+function showGallery(card, category){
+
+    document.querySelectorAll(".flip-card").forEach(c=>{
+        c.classList.remove("active");
+    });
+
+    document.querySelector(".card-grid")
+        .classList.add("has-active");
+
+    card.classList.add("active");
+
+    let gallery =
+        document.getElementById("galleryContainer");
+
+    gallery.innerHTML = "";
+
+    galleries[category].forEach(item => {
+
+    gallery.innerHTML += `
+    <div class="gallery-item">
+        <img src="${item.img}" class="gallery-photo">
+        <p class="photo-note">${item.note}</p>
+    </div>
+    `;
+
+});
+
+    gallery.classList.remove("show-gallery");
+
+    void gallery.offsetWidth;
+
+    gallery.classList.add("show-gallery");
+    
+    const visitBtn =
+    document.getElementById("visitLink");
+
+    visitBtn.href = links[category];
+
+    visitBtn.classList.add("show");
+
+    window.scrollTo({
+        top: gallery.offsetTop - 150,
+        behavior:"smooth"
+    });
+}
+
+// OPEN LIGHTBOX
+document.addEventListener("click", function(e){
+
+    if(e.target.classList.contains("gallery-photo")){
+
+        document
+        .getElementById("lightbox-img")
+        .src = e.target.src;
+
+        document
+        .getElementById("lightbox")
+        .classList.add("show");
+    }
+
+});
+
+// CLOSE LIGHTBOX
+document
+.getElementById("lightbox")
+.addEventListener("click", function(){
+
+    this.classList.remove("show");
+
+});
+
+window.addEventListener("load", function () {
+    document.getElementById("bgMusic").play().catch(() => {});
+});
+
+document.addEventListener("click", function () {
+    document.getElementById("bgMusic").play();
+}, { once: true });
+</script>
+
+<!-- DISCLAIMER -->
+<footer>
+
+Copyright © 2026 Anis's Digital World 
+</footer>
+</body>
+</html>

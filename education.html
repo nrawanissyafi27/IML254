@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="keywords" content="personal website, student, profile">
+<meta name="description" content="My Personal Website">
+<meta name="author" content="Your Name">
+
+<title>My Personal Website</title>
+
+<link rel="stylesheet" href="css/education.css">
+
+</head>
+
+<body>
+
+<audio id="bgMusic" autoplay loop>
+    <source src="audio/XO.mp3" type="audio/mpeg">
+</audio>
+
+<!-- HEADER -->
+<header>
+
+<div class="logo">
+    <a href="index.html">
+        <img src="image/a3.png" alt="Website Logo">
+    </a>
+</div>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">It's Me</a>
+    <a href="education.html">Education</a>
+    <a href="family.html">My Beloved</a>
+    <a href="interest.html">Interest</a>
+    <a href="socials.html">Socialzz</a>
+    <a href="gallery.html">Gallery</a>
+</nav>
+
+</header>
+
+<!-- MAIN CONTENT -->
+<div class="main-content">
+<h2 class="edu-heading">˙✧˖°𝐄𝐝𝐮𝐜𝐚𝐭𝐢𝐨𝐧 𝐉𝐨𝐮𝐫𝐧𝐞𝐲⋆⭒˚.⋆</h2>
+
+<p class="edu-subtitle">The institutions that shaped my academic journey.</p>
+
+<p class="edu-note">
+   Click photo to view description
+</p>
+
+<div class="star-layout">
+
+    <div class="edu-card top-card" onclick="openCard(this)">
+        <div class="edu-title">🌱 Kindergarten</div>
+        <img src="image/maiwp.jpg" alt="Kindergarten">
+        <div class="edu-desc">
+            <h3>Tadika MAIWP</h3>
+            <p>My first school when I'm 5 years old until 6 years old. This school introduced me about alphabets, numbers and anything.</p>
+        </div>
+    </div>
+
+    <div class="edu-card left-card" onclick="openCard(this)">
+        <div class="edu-title">🏫 1st Primary School</div>
+        <img src="image/skkb.jpeg" alt="Primary">
+        <div class="edu-desc">
+            <h3>SK Kampong Batu</h3>
+            <p>This is my first primary school which is located in Kuala Lumpur. I stayed at the school until grade 3 before moving to Kedah. This school gave me many memories.</p>
+        </div>
+    </div>
+
+    <div class="edu-card right-card" onclick="openCard(this)">
+        <div class="edu-title">🏫 2nd Primary School</div>
+        <img src="image/skkp.jpeg" alt="Primary">
+        <div class="edu-desc">
+            <h3>SK Kampong Pasir</h3>
+            <p>This is my second primary school which is located in Merbok,Kedah. I stayed at the school started grade 4 until grade 6. While at this school, I achieved many things, especially in sports, namely handball, where I won the championship for two years.</p>
+        </div>
+    </div>
+
+    <div class="edu-card bottom-left" onclick="openCard(this)">
+        <div class="edu-title">🎓 Secondary School</div>
+        <img src="image/mmmk.jpeg" alt="Secondary">
+        <div class="edu-desc">
+            <h3>Maktab Mahmud Merbok</h3>
+            <p>My secondary school that have bitterweet memories. Even though, I still active in sports but this time I playing netball reprensting the school and I also achieve higher grade in form 4 special examination named Saadah Diniyah.</p>
+        </div>
+    </div>
+
+    <div class="edu-card bottom-right" onclick="openCard(this)">
+        <div class="edu-title">🎖 University</div>
+        <img src="image/uitmkedah.jpg" alt="UiTM">
+        <div class="edu-desc">
+            <h3>UiTM Kedah</h3>
+            <p>Now I'm studying at UiTM Kedah, I'm currently in my fourth semester of Diploma of Library Informatics. In this university, I'm also joined marching band club which is named De' Falcon. In August last year, I'm joining  international level competition which is named Malaysian World Band Competition to representing UiTM Kedah.</p>
+        </div>
+    </div>
+
+</div>
+
+<script>
+function openCard(selectedCard){
+
+    document.querySelectorAll('.edu-card').forEach(card => {
+
+        if(card === selectedCard){
+            card.classList.toggle('active');
+        } else {
+            card.classList.remove('active');
+        }
+
+    });
+
+}
+
+window.addEventListener("load", function () {
+    document.getElementById("bgMusic").play().catch(() => {});
+});
+
+document.addEventListener("click", function () {
+    document.getElementById("bgMusic").play();
+}, { once: true });
+
+</script>
+
+<!-- DISCLAIMER -->
+<footer>
+
+Copyright © 2026 Anis's Digital World
+
+</footer>
+</body>
+</html>

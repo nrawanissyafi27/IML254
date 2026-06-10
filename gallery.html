@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="keywords" content="personal website, student, profile">
+<meta name="description" content="My Personal Website">
+<meta name="author" content="Your Name">
+
+<title>My Personal Website</title>
+
+<link rel="stylesheet" href="css/gallery.css">
+
+</head>
+
+<body>
+
+<audio id="bgMusic" autoplay loop>
+    <source src="audio/XO.mp3" type="audio/mpeg">
+</audio>
+
+<!-- HEADER -->
+<header> 
+
+<div class="logo">
+    <a href="index.html">
+        <img src="image/a3.png" alt="Website Logo">
+    </a>
+</div>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">It's Me</a>
+    <a href="education.html">Education</a>
+    <a href="family.html">My Beloved</a>
+    <a href="interest.html">Interest</a>
+    <a href="socials.html">Socialzz</a>
+    <a href="gallery.html">Gallery</a>
+</nav>
+
+</header> 
+
+<!-- MAIN CONTENT -->
+<div class="gallery-container">
+
+    <h1>✩₊˚.⋆𝐌𝐨𝐦𝐞𝐧𝐭𝐬 𝐖𝐨𝐫𝐭𝐡 𝐊𝐞𝐞𝐩𝐢𝐧𝐠☾⋆⁺₊✧</h1>
+  
+    <div class="quote-box">
+    <span id="quote"></span>
+</div>
+
+    <div class="carousel">
+
+        <button class="nav prev">&#10094;</button>
+
+        <div class="gallery-track">
+
+            <img src="image/memories1.jpeg" class="card">
+	    <div class="pattern"></div>
+            <img src="image/memories2.jpeg" class="card">
+	    <div class="pattern"></div>
+            <img src="image/memories3.jpeg" class="card">
+	    <div class="pattern"></div>
+            <img src="image/memories4.jpeg" class="card">
+            <div class="pattern"></div>
+            <img src="image/memories5.jpeg" class="card">
+	    <div class="pattern"></div>
+            <img src="image/memories6.jpeg" class="card">
+	    <div class="pattern"></div>
+
+        </div>
+
+        <button class="nav next">&#10095;</button>
+
+    </div>
+
+<div class="gallery-info">
+
+    <div class="memory-counter">
+        Memory <span id="currentMemory">1</span> / 6
+    </div>
+
+    <div class="memory-details">
+
+        <div class="detail-box">
+            <span>📍Place</span>
+            <p id="memoryPlace">Kuala Lumpur</p>
+        </div>
+
+        <div class="detail-box">
+            <span>📝Details</span>
+            <p id="memoryWith">Holiday</p>
+        </div>
+
+        <div class="detail-box">
+            <span>📅Date</span>
+            <p id="memoryDate">January 2025</p>
+        </div>
+
+    </div>
+
+</div>
+</div>
+
+<script>
+const cards = document.querySelectorAll(".card");
+
+const memoryData = [
+
+{
+    place:"Maktab Mahmud Merbok",
+    details:"Result SPM 2023",
+    date:"Jun 2024"
+},
+
+{
+    place:"Stadium Sultan Abdul Halim, Kedah",
+    details:"Before training for MWBC 2025",
+    date:"September 2025"
+},
+
+{
+    place:"KTM Sungai Petani, Kedah",
+    details:"Trip to Alor Setar with friends",
+    date:"February 2025"
+},
+
+{
+    place:"Ipoh, Perak",
+    details:"Pangkalan Tentera Udara",
+    date:"November 2025"
+},
+
+{
+    place:"Dewan Perdana, UiTM Kedah",
+    details:"Hyperacts performance",
+    date:"December 2025"
+},
+
+{
+    place:"Non Cafe AOR, Alor Setar",
+    details:"Food hunting with firends",
+    date:"April 2026"
+}
+
+];
+
+let current = 0;
+
+function updateInfo(){
+
+    document.getElementById("currentMemory")
+    .textContent = current + 1;
+
+    document.getElementById("memoryPlace")
+    .textContent = memoryData[current].place;
+
+    document.getElementById("memoryWith")
+    .textContent = memoryData[current].details;
+
+    document.getElementById("memoryDate")
+    .textContent = memoryData[current].date;
+}
+
+function updateGallery(){
+
+    cards.forEach(card=>{
+        card.classList.remove(
+            "active",
+            "left",
+            "right",
+            "hidden"
+        );
+    });
+
+    cards[current].classList.add("active");
+
+    let left =
+        (current - 1 + cards.length)
+        % cards.length;
+
+    let right =
+        (current + 1)
+        % cards.length;
+
+    cards[left].classList.add("left");
+    cards[right].classList.add("right");
+
+    cards.forEach((card,index)=>{
+
+        if(
+            index !== current &&
+            index !== left &&
+            index !== right
+        ){
+            card.classList.add("hidden");
+        }
+
+    });
+
+    updateInfo();
+}
+
+document
+.querySelector(".next")
+.addEventListener("click",()=>{
+
+    current =
+    (current + 1)
+    % cards.length;
+
+    updateGallery();
+
+});
+
+document
+.querySelector(".prev")
+.addEventListener("click",()=>{
+
+    current =
+    (current - 1 + cards.length)
+    % cards.length;
+
+    updateGallery();
+
+});
+
+updateGallery();
+
+const text =
+"❝ Every picture holds a memory, every memory tells a story. ❞";
+
+let i = 0;
+
+function typeQuote(){
+
+    if(i < text.length){
+
+        document.getElementById("quote").innerHTML += text.charAt(i);
+
+        i++;
+
+        setTimeout(typeQuote, 40);
+    }
+}
+
+typeQuote();
+
+window.addEventListener("load", function () {
+    document.getElementById("bgMusic").play().catch(() => {});
+});
+
+document.addEventListener("click", function () {
+    document.getElementById("bgMusic").play();
+}, { once: true });
+</script>
+
+<!-- DISCLAIMER -->
+<footer>
+
+Copyright © 2026 Anis's Digital Website 
+</footer>
+</body>
+</html>

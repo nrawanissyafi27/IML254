@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="keywords" content="personal website, student, profile">
+<meta name="description" content="My Personal Website">
+<meta name="author" content="Your Name">
+
+<title>My Personal Website</title>
+
+<link rel="stylesheet" href="css/index.css">
+
+</head>
+
+<body>
+
+<audio id="bgMusic" loop hidden>
+    <source src="audio/XO.mp3" type="audio/mpeg">
+</audio>
+
+<!-- HEADER -->
+<header>
+
+<div class="logo">
+    <a href="index.html">
+        <img src="image/a3.png" alt="Website Logo">
+    </a>
+</div>
+
+<nav>
+  <a href="index.html" onclick="playMusic()">Home</a>
+    <a href="about.html">It's Me</a>
+    <a href="education.html">Education</a>
+    <a href="family.html">My Beloved</a>
+    <a href="interest.html">Interest</a>
+    <a href="socials.html">Socialzz</a>
+    <a href="gallery.html">Gallery</a>
+</nav>
+
+</header>
+
+<div class="musicbox">
+    <button onclick="playMusic()">
+        🎵 Play Music
+    </button>
+</div>
+
+<div class="clockbox">
+    <h4>🕰️Anis's Time Corner</h4>
+    <div id="clock"></div>
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div class="main-content">
+
+    <h2>⋆˚࿔𝐀 𝐆𝐥𝐢𝐦𝐩𝐬𝐞 𝐈𝐧𝐭𝐨 𝐀𝐧𝐢𝐬'𝐬 𝐉𝐨𝐮𝐫𝐧𝐞𝐲𝜗𝜚˚⋆</h2>
+
+    <!-- SLIDESHOW CONTAINER -->
+    <div class="slideshow-container">
+
+      <div class="mySlides fade">
+        <img src="image/pic2.jpeg" class="slide-image">
+      </div>
+
+      <div class="mySlides fade">
+        <img src="image/pic3.jpeg" class="slide-image">
+      </div>
+
+      <div class="mySlides fade">
+        <img src="image/pic4.jpeg" class="slide-image">
+      </div>
+
+      <div class="mySlides fade">
+        <img src="image/pic5.jpeg" class="slide-image">
+      </div>
+
+      <a class="next" onclick="plusSlides(1)">❯</a>
+
+    </div>
+
+    <br>
+
+    <div style="text-align:center">
+      <span class="dot" onclick="currentSlide(1)"></span>
+      <span class="dot" onclick="currentSlide(2)"></span>
+      <span class="dot" onclick="currentSlide(3)"></span>
+      <span class="dot" onclick="currentSlide(4)"></span>
+    </div>
+
+   <p class="welcome-text">
+✨ 𝐖𝐞𝐥𝐜𝐨𝐦𝐞 𝐭𝐨 𝐦𝐲 𝐥𝐢𝐭𝐭𝐥𝐞 𝐜𝐨𝐫𝐧𝐞𝐫 𝐨𝐟 𝐭𝐡𝐞 𝐢𝐧𝐭𝐞𝐫𝐧𝐞𝐭! ✨ 𝐄𝐱𝐩𝐥𝐨𝐫𝐞 𝐦𝐲 𝐬𝐭𝐨𝐫𝐲 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐦𝐲 𝐀𝐛𝐨𝐮𝐭 𝐌𝐞 𝐬𝐞𝐜𝐭𝐢𝐨𝐧,  𝐞𝐝𝐮𝐜𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐣𝐨𝐮𝐫𝐧𝐞𝐲, 𝐟𝐚𝐯𝐨𝐫𝐢𝐭𝐞 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐬, 𝐛𝐞𝐥𝐨𝐯𝐞𝐝 𝐟𝐚𝐦𝐢𝐥𝐲, 𝐭𝐫𝐞𝐚𝐬𝐮𝐫𝐞𝐝 𝐠𝐚𝐥𝐥𝐞𝐫𝐲 𝐦𝐨𝐦𝐞𝐧𝐭𝐬,  𝐚𝐧𝐝 𝐬𝐨𝐜𝐢𝐚𝐥 𝐦𝐞𝐝𝐢𝐚 𝐩𝐥𝐚𝐭𝐟𝐨𝐫𝐦𝐬. 𝐈’𝐦 𝐡𝐚𝐩𝐩𝐲 𝐭𝐨 𝐬𝐡𝐚𝐫𝐞 𝐚 𝐩𝐚𝐫𝐭 𝐨𝐟 𝐦𝐲 𝐥𝐢𝐟𝐞 𝐰𝐢𝐭𝐡 𝐲𝐨𝐮. ♡</p>
+
+    <!-- Profile Picture moved below slideshow -->
+<div class="photo-marquee">
+    <div class="photo-track">
+
+    <div class="photo-item">
+        <a href="about.html">
+            <img src="image/background2.png" class="moving-photo">
+        </a>
+        <span class="photo-text">About Me 🌸</span>
+    </div>
+
+    <div class="photo-item">
+        <a href="education.html">
+            <img src="image/background3.png" class="moving-photo">
+        </a>
+        <span class="photo-text">Education 🎓</span>
+    </div>
+
+    <div class="photo-item">
+        <a href="family.html">
+            <img src="image/background4.png" class="moving-photo">
+        </a>
+        <span class="photo-text">My Beloved 👨‍👩‍👧‍👦</span>
+    </div>
+
+    <div class="photo-item">
+        <a href="interest.html">
+            <img src="image/background5.png" class="moving-photo">
+        </a>
+        <span class="photo-text">Interests ✨</span>
+    </div>
+
+    <div class="photo-item">
+        <a href="socials.html">
+            <img src="image/background6.png" class="moving-photo">
+        </a>
+        <span class="photo-text">Socialzzz 📱</span>
+    </div>
+
+    <div class="photo-item">
+        <a href="gallery.html">
+            <img src="image/background7.png" class="moving-photo">
+        </a>
+        <span class="photo-text">Gallery 📸</span>
+    </div>
+
+    <!-- Duplicate for smooth marquee -->
+
+    <div class="photo-item">
+        <a href="about.html">
+            <img src="image/background2.png" class="moving-photo">
+        </a>
+        <span class="photo-text">About Me 🌸</span>
+    </div>
+
+    <div class="photo-item">
+        <a href="education.html">
+            <img src="image/background3.png" class="moving-photo">
+        </a>
+        <span class="photo-text">Education 🎓</span>
+    </div>
+
+    <div class="photo-item">
+        <a href="family.html">
+            <img src="image/background4.png" class="moving-photo">
+        </a>
+        <span class="photo-text">My Beloved 👨‍👩‍👧‍👦</span>
+    </div>
+
+    <div class="photo-item">
+        <a href="interest.html">
+            <img src="image/background5.png" class="moving-photo">
+        </a>
+        <span class="photo-text">Interests ✨</span>
+    </div>
+
+    <div class="photo-item">
+        <a href="socials.html">
+            <img src="image/background6.png" class="moving-photo">
+        </a>
+        <span class="photo-text">Socialzzz 📱</span>
+    </div>
+
+    <div class="photo-item">
+        <a href="gallery.html">
+            <img src="image/background7.png" class="moving-photo">
+        </a>
+        <span class="photo-text">Gallery 📸</span>
+    </div>
+
+</div> 
+</div>
+
+<script>
+
+let slideIndex = 1;
+showSlides(slideIndex);
+
+function plusSlides(n){
+  showSlides(slideIndex += n);
+}
+
+function currentSlide(n){
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n){
+
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  let dots = document.getElementsByClassName("dot");
+
+  if(n > slides.length){
+    slideIndex = 1;
+  }
+
+  if(n < 1){
+    slideIndex = slides.length;
+  }
+
+  for(i = 0; i < slides.length; i++){
+    slides[i].style.display = "none";
+  }
+
+  for(i = 0; i < dots.length; i++){
+    dots[i].className =
+    dots[i].className.replace(" active", "");
+  }
+
+  slides[slideIndex-1].style.display = "block";
+
+  dots[slideIndex-1].className += " active";
+}
+
+/* AUTO SLIDESHOW */
+setInterval(function(){
+    plusSlides(1);
+}, 5000);
+
+function updateClock(){
+
+    const now = new Date();
+
+    document.getElementById("clock").innerHTML =
+        now.toLocaleTimeString() +
+        "<br>" +
+        now.toDateString();
+
+}
+
+setInterval(updateClock, 1000);
+
+updateClock();
+
+function playMusic() {
+    const music = document.getElementById("bgMusic");
+
+    music.play()
+        .then(() => {
+            console.log("Music started");
+        })
+        .catch(err => {
+            console.log("Play failed:", err);
+        });
+}
+
+window.addEventListener("load", function () {
+    playMusic();
+});
+
+document.addEventListener("click", function () {
+    playMusic();
+}, { once: true });
+</script>
+
+<!-- DISCLAIMER -->
+<footer>
+
+Copyright © 2026 Anis's Digital World
+
+</footer>
+</body>
+</html>
